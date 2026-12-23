@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>First Sourdough Loaf: Step-by-Step Guide</title>
+<style>
+  :root { --bg:#fbf6ee; --card:#fff; --ink:#2b2118; --muted:#7a6a5a; --accent:#b5651d; --ok:#2f7d4f; --line:#eadfce; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  header { background:var(--accent); color:#fff; padding:24px 18px 20px; }
+  header h1 { margin:0 0 6px; font-size:26px; line-height:1.2; }
+  header p { margin:0; opacity:.95; font-size:15px; }
+  main { max-width:720px; margin:0 auto; padding:14px 14px 80px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 14px; }
+  nav a { background:#fff; border:1px solid var(--line); border-radius:20px; padding:6px 12px; font-size:14px; color:var(--accent); text-decoration:none; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 16px 10px; margin:14px 0; }
+  h2 { margin:0 0 2px; font-size:21px; }
+  .when { color:var(--accent); font-weight:600; font-size:14px; margin-bottom:8px; text-transform:uppercase; letter-spacing:.03em; }
+  h3 { margin:14px 0 4px; font-size:17px; }
+  ul.steps { list-style:none; padding:0; margin:8px 0; }
+  ul.steps li { display:flex; gap:10px; padding:9px 0; border-top:1px solid var(--line); }
+  ul.steps li:first-child { border-top:none; }
+  ul.steps input { flex:0 0 26px; width:26px; height:26px; margin-top:2px; accent-color:var(--ok); }
+  ul.steps li.done span { color:var(--muted); text-decoration:line-through; }
+  .note { background:#fff4e0; border-left:4px solid var(--accent); padding:10px 12px; border-radius:6px; margin:10px 0; font-size:15px; }
+  .tip { background:#eaf5ee; border-left:4px solid var(--ok); padding:10px 12px; border-radius:6px; margin:10px 0; font-size:15px; }
+  table { border-collapse:collapse; width:100%; margin:8px 0; font-size:16px; }
+  td, th { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-size:13px; text-transform:uppercase; }
+  .timer { display:flex; align-items:center; gap:10px; margin:8px 0 10px; padding:10px 12px; background:#f3ece0; border-radius:10px; }
+  .timer .t { font:600 26px/1 ui-monospace, Menlo, monospace; min-width:84px; }
+  .timer .label { flex:1; font-size:14px; color:var(--muted); }
+  button { font:inherit; font-size:15px; border:0; border-radius:8px; padding:8px 14px; background:var(--accent); color:#fff; }
+  button.alt { background:#d9cdb9; color:var(--ink); }
+  .ring { animation:pulse .8s infinite; }
+  @keyframes pulse { 50% { background:#ffd9a8; } }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:10px; }
+  .reset { display:block; margin:18px auto 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>First Sourdough Loaf</h1>
+  <p>Step-by-step guide: feed the starter Tuesday night, bake Wednesday night. Tap a step to check it off.</p>
+</header>
+<main>
+<nav>
+  <a href="#ingredients">Ingredients</a>
+  <a href="#tonight">Tue night</a>
+  <a href="#check">Wed: check</a>
+  <a href="#mix">Mix</a>
+  <a href="#folds">Folds</a>
+  <a href="#rise">Rise</a>
+  <a href="#shape">Shape</a>
+  <a href="#bake">Bake</a>
+  <a href="#help">Help</a>
+</nav>
+
+<section id="ingredients">
+  <h2>What you need</h2>
+  <h3>Starter feeding (Tuesday night)</h3>
+  <table>
+    <tr><td>Active starter</td><td><b>25 g</b></td></tr>
+    <tr><td>Warm water</td><td><b>50 g</b> (50 ml)</td></tr>
+    <tr><td>Unbleached flour (bread flour or all-purpose)</td><td><b>25 g</b></td></tr>
+    <tr><td>Whole wheat flour (whole spelt also works)</td><td><b>25 g</b></td></tr>
+  </table>
+  <h3>The dough (Wednesday)</h3>
+  <table>
+    <tr><td>Ripe starter</td><td><b>100 g</b></td></tr>
+    <tr><td>Water, room temperature</td><td><b>330 g</b></td></tr>
+    <tr><td>Unbleached all-purpose flour</td><td><b>450 g</b></td></tr>
+    <tr><td>Whole spelt flour (or more all-purpose)</td><td><b>50 g</b></td></tr>
+    <tr><td>Fine salt</td><td><b>10 g</b></td></tr>
+  </table>
+  <h3>Tools</h3>
+  <ul class="steps" data-key="tools">
+    <li><input type="checkbox"><span>Kitchen scale (grams)</span></li>
+    <li><input type="checkbox"><span>Clean jar or the starter container, with a loose lid</span></li>
+    <li><input type="checkbox"><span>Large mixing bowl (about 3 quarts) and a cover or plate</span></li>
+    <li><input type="checkbox"><span>Medium bowl and a clean kitchen towel for the final rise</span></li>
+    <li><input type="checkbox"><span>Dutch oven or heavy pot with a lid that can go to 450F</span></li>
+    <li><input type="checkbox"><span>Parchment paper, oven mitts, sharp knife or razor</span></li>
+  </ul>
+  <div class="note">Tip: keep the starter jar out of direct heat and drafts. A kitchen around 68-72F is perfect.</div>
+</section>
+
+<section id="tonight">
+  <div class="when">Tuesday night, about 8-9 PM</div>
+  <h2>1. Feed the starter</h2>
+  <ul class="steps" data-key="feed">
+    <li><input type="checkbox"><span>Put a clean jar on the scale and press zero (tare).</span></li>
+    <li><input type="checkbox"><span>Stir your starter, then scoop <b>25 g</b> into the jar. Discard the rest (or save it for pancakes).</span></li>
+    <li><input type="checkbox"><span>Add <b>50 g warm water</b> (it should feel barely warm, not hot). Stir until mostly dissolved.</span></li>
+    <li><input type="checkbox"><span>Add <b>25 g unbleached flour</b> and <b>25 g whole wheat flour</b>. Stir until no dry flour is left. It should look like thick pancake batter.</span></li>
+    <li><input type="checkbox"><span>Scrape down the sides. Put a rubber band or piece of tape on the jar at the level of the top of the mixture.</span></li>
+    <li><input type="checkbox"><span>Rest the lid loosely on top (do not seal it). Leave it on the counter overnight, away from the stove and heat vents.</span></li>
+  </ul>
+  <div class="tip">Nothing else to do tonight. Do not check on it or stir it.</div>
+</section>
+
+<section id="check">
+  <div class="when">Wednesday, about 7:30-8 AM</div>
+  <h2>2. Check the starter</h2>
+  <p>You are looking for a starter that is ready to raise bread:</p>
+  <ul class="steps" data-key="check">
+    <li><input type="checkbox"><span>It has about <b>doubled</b> past your rubber band, and the top is domed or just starting to dip.</span></li>
+    <li><input type="checkbox"><span>It is full of bubbles and smells pleasantly sour or yeasty.</span></li>
+    <li><input type="checkbox"><span>Float test: drop a small spoonful into a glass of water. If it floats, it is ready.</span></li>
+  </ul>
+  <div class="note"><b>Not doubled yet?</b> Stir in 25 g flour and 25 g water and wait 3-4 more hours, then start the next step. Everything below just shifts later, and you will bake around 9-10 PM. Or add 1/4 tsp instant yeast to the dough as insurance.</div>
+</section>
+
+<section id="mix">
+  <div class="when">Wednesday, about 8:30 AM</div>
+  <h2>3. Mix the dough</h2>
+  <ul class="steps" data-key="mix">
+    <li><input type="checkbox"><span>Put the large bowl on the scale and press tare.</span></li>
+    <li><input type="checkbox"><span>Add <b>330 g room-temperature water</b>, then <b>100 g ripe starter</b>. Swish it with your hand until the starter mostly dissolves and the water looks milky.</span></li>
+    <li><input type="checkbox"><span>Add <b>450 g all-purpose flour</b>, <b>50 g whole spelt</b> and <b>10 g salt</b>.</span></li>
+    <li><input type="checkbox"><span>Squeeze and pinch the dough with your hand until there is no dry flour. It will look shaggy and sticky. That is normal.</span></li>
+    <li><input type="checkbox"><span>Cover the bowl and rest it for 30 minutes.</span></li>
+  </ul>
+  <div class="timer" data-min="30"><span class="t">30:00</span><span class="label">Rest</span><button>Start</button><button class="alt">Reset</button></div>
+  <div class="note">Save about 25 g of your starter in the jar. Feed it again (25 g starter, 50 g water, 50 g flour) and keep it on the counter so you can bake again.</div>
+</section>
+
+<section id="folds">
+  <div class="when">Wednesday, about 9:00-10:00 AM</div>
+  <h2>4. Three stretch-and-folds</h2>
+  <p>Do this 3 times, 30 minutes apart. It builds strength without kneading.</p>
+  <ul class="steps" data-key="folds">
+    <li><input type="checkbox"><span>Wet one hand with water so it does not stick.</span></li>
+    <li><input type="checkbox"><span>Grab the edge of the dough on one side, gently stretch it up (it should stretch a few inches), and fold it over to the middle.</span></li>
+    <li><input type="checkbox"><span>Turn the bowl a quarter turn and repeat. Do 4 pulls in all, so you have gone all the way around. That is one fold.</span></li>
+    <li><input type="checkbox"><span>Cover and rest 30 minutes, then do fold 2, rest, then fold 3.</span></li>
+  </ul>
+  <div class="timer" data-min="30"><span class="t">30:00</span><span class="label">Until fold 2</span><button>Start</button><button class="alt">Reset</button></div>
+  <div class="timer" data-min="30"><span class="t">30:00</span><span class="label">Until fold 3</span><button>Start</button><button class="alt">Reset</button></div>
+  <div class="tip">Be gentle. All-purpose flour makes a slightly softer dough than bread flour. If it sticks, wet your hand again instead of adding flour.</div>
+</section>
+
+<section id="rise">
+  <div class="when">Wednesday, about 10:30 AM to 2 PM</div>
+  <h2>5. Let it rise</h2>
+  <ul class="steps" data-key="rise">
+    <li><input type="checkbox"><span>After fold 3, cover the bowl and leave it on the counter.</span></li>
+    <li><input type="checkbox"><span>Around 2 PM, look at it. It is ready when it is about <b>50-75% bigger</b>, jiggles like jelly when you shake the bowl, has bubbles on top and along the sides, and the edges are domed.</span></li>
+    <li><input type="checkbox"><span>If it still looks flat, wait another 30-60 minutes. A cool kitchen takes longer.</span></li>
+  </ul>
+  <div class="note">If it more than doubles and looks very slack and sloshy, shape it right away so it does not over-rise.</div>
+</section>
+
+<section id="shape">
+  <div class="when">Wednesday, about 2:00-2:45 PM</div>
+  <h2>6. Shape and chill</h2>
+  <ul class="steps" data-key="shape">
+    <li><input type="checkbox"><span>Lightly flour your counter and your hands. Use a spatula to ease the dough out onto the counter.</span></li>
+    <li><input type="checkbox"><span>Fold the four edges into the middle, like folding an envelope, to make a rough ball. Flip it so the smooth side faces up.</span></li>
+    <li><input type="checkbox"><span>Cup the dough with both hands and drag it toward you in a circle to tighten the top into a smooth, tight ball. Rest it, uncovered, for 20 minutes.</span></li>
+    <li><input type="checkbox"><span>Line the medium bowl with a clean towel and dust it generously with flour (use some spelt or all-purpose flour).</span></li>
+    <li><input type="checkbox"><span>Drag the ball toward you once more to tighten it, then lift it into the bowl <b>seam side up</b>.</span></li>
+    <li><input type="checkbox"><span>Cover with a plate or wrap and put it in the fridge for 3-4 hours.</span></li>
+  </ul>
+  <div class="timer" data-min="20"><span class="t">20:00</span><span class="label">Bench rest</span><button>Start</button><button class="alt">Reset</button></div>
+</section>
+
+<section id="bake">
+  <div class="when">Wednesday, about 6:00-7:30 PM</div>
+  <h2>7. Bake</h2>
+  <h3>Preheat (about 6:00 PM)</h3>
+  <ul class="steps" data-key="preheat">
+    <li><input type="checkbox"><span>Put the empty Dutch oven with the lid on in the oven. Set the oven to <b>450F</b>.</span></li>
+    <li><input type="checkbox"><span>Wait 30-40 minutes after it reaches temperature, so the pot gets very hot.</span></li>
+  </ul>
+  <div class="timer" data-min="40"><span class="t">40:00</span><span class="label">Preheat</span><button>Start</button><button class="alt">Reset</button></div>
+  <h3>Load and bake (about 6:40 PM)</h3>
+  <ul class="steps" data-key="bake">
+    <li><input type="checkbox"><span>Cut a sheet of parchment slightly larger than the loaf. Tip the cold dough out of the bowl onto it, so the smooth side is up.</span></li>
+    <li><input type="checkbox"><span>With a sharp knife or razor, cut one slash about 1/2 inch deep across the top.</span></li>
+    <li><input type="checkbox"><span>With oven mitts on, carefully take out the hot pot and remove the lid. Lift the parchment with the dough and lower it into the pot. Put the lid back on and return it to the oven.</span></li>
+    <li><input type="checkbox"><span>Bake <b>25 minutes with the lid ON</b>.</span></li>
+  </ul>
+  <div class="timer" data-min="25"><span class="t">25:00</span><span class="label">Lid on</span><button>Start</button><button class="alt">Reset</button></div>
+  <ul class="steps" data-key="bake2">
+    <li><input type="checkbox"><span>Remove the lid (the pot is very hot). Bake about <b>20 more minutes</b>, until the crust is deep golden brown.</span></li>
+    <li><input type="checkbox"><span>Lift the loaf out onto a wire rack.</span></li>
+  </ul>
+  <div class="timer" data-min="20"><span class="t">20:00</span><span class="label">Lid off</span><button>Start</button><button class="alt">Reset</button></div>
+  <h3>Cool</h3>
+  <ul class="steps" data-key="cool">
+    <li><input type="checkbox"><span>Let it cool for <b>at least 1 hour</b> before slicing. The inside is still cooking and will be gummy if you cut too early.</span></li>
+    <li><input type="checkbox"><span>Serve with good butter. You may hear the crust crackle as it cools.</span></li>
+  </ul>
+</section>
+
+<section id="help">
+  <h2>If something looks off</h2>
+  <ul>
+    <li><b>Starter did not rise overnight:</b> it may need another feeding. See the note in step 2, or add 1/4 tsp instant yeast to the dough.</li>
+    <li><b>Dough is very sticky:</b> normal. Wet your hands rather than adding flour.</li>
+    <li><b>Dough has not grown after 4-5 hours:</b> give it more time, up to a couple of hours. Cool rooms are slow.</li>
+    <li><b>Dough looks flat and soupy:</b> it likely over-rose. Shape it quickly anyway and bake it. It will be flatter but still tasty.</li>
+    <li><b>Loaf is dense:</b> still good bread, and it gets better with each loaf.</li>
+    <li><b>Backup plan:</b> shape the dough, leave it in the fridge overnight, and bake it the next morning.</li>
+  </ul>
+  <button class="reset alt" id="resetAll">Uncheck everything</button>
+</section>
+<footer>Timers work while this page is open. Keep your screen on, and set a phone alarm as a backup.</footer>
+</main>
+<script>
+(function () {
+  // Checkbox persistence
+  var boxes = document.querySelectorAll('ul.steps');
+  boxes.forEach(function (ul) {
+    var key = 'sd-' + ul.getAttribute('data-key');
+    var saved = [];
+    try { saved = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) {}
+    ul.querySelectorAll('li').forEach(function (li, i) {
+      var cb = li.querySelector('input');
+      if (saved[i]) { cb.checked = true; li.classList.add('done'); }
+      cb.addEventListener('change', function () {
+        li.classList.toggle('done', cb.checked);
+        var state = [];
+        ul.querySelectorAll('input').forEach(function (c) { state.push(c.checked); });
+        try { localStorage.setItem(key, JSON.stringify(state)); } catch (e) {}
+      });
+    });
+  });
+  document.getElementById('resetAll').addEventListener('click', function () {
+    if (!confirm('Uncheck every step?')) return;
+    Object.keys(localStorage).filter(function (k) { return k.indexOf('sd-') === 0; })
+      .forEach(function (k) { localStorage.removeItem(k); });
+    document.querySelectorAll('ul.steps input').forEach(function (c) { c.checked = false; });
+    document.querySelectorAll('ul.steps li').forEach(function (l) { l.classList.remove('done'); });
+  });
+
+  // Timers
+  function fmt(s) { var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }
+  function beep() {
+    try {
+      var ctx = new (window.AudioContext || window.webkitAudioContext)();
+      [0, 0.35, 0.7].forEach(function (d) {
+        var o = ctx.createOscillator(), g = ctx.createGain();
+        o.frequency.value = 880; o.connect(g); g.connect(ctx.destination);
+        g.gain.value = 0.2; o.start(ctx.currentTime + d); o.stop(ctx.currentTime + d + 0.25);
+      });
+    } catch (e) {}
+    if (navigator.vibrate) navigator.vibrate([300, 150, 300, 150, 300]);
+  }
+  document.querySelectorAll('.timer').forEach(function (el) {
+    var total = parseInt(el.getAttribute('data-min'), 10) * 60;
+    var disp = el.querySelector('.t'), btns = el.querySelectorAll('button');
+    var start = btns[0], reset = btns[1], end = null, iv = null;
+    function tick() {
+      var left = Math.max(0, Math.round((end - Date.now()) / 1000));
+      disp.textContent = fmt(left);
+      if (left <= 0) { clearInterval(iv); iv = null; start.textContent = 'Start'; el.classList.add('ring'); beep(); }
+    }
+    start.addEventListener('click', function () {
+      if (iv) { clearInterval(iv); iv = null; total = Math.max(0, Math.round((end - Date.now()) / 1000)); start.textContent = 'Resume'; return; }
+      el.classList.remove('ring');
+      if (total <= 0) total = parseInt(el.getAttribute('data-min'), 10) * 60;
+      end = Date.now() + total * 1000; start.textContent = 'Pause';
+      iv = setInterval(tick, 500); tick();
+    });
+    reset.addEventListener('click', function () {
+      clearInterval(iv); iv = null; el.classList.remove('ring');
+      total = parseInt(el.getAttribute('data-min'), 10) * 60; disp.textContent = fmt(total); start.textContent = 'Start';
+    });
+  });
+})();
+</script>
+</body>
+</html>
